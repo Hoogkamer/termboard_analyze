@@ -1,73 +1,32 @@
-# Termboard Analyze
+# Termboard Knowledge Base (`termboard_analyze`)
 
-This repository contains resources, documentation, and case studies for using [Termboard](https://termboard.com) as an investigative analysis tool for network analysis, intelligence work, and investigative journalism.
+Central repository for semantic modeling knowledge, vision explorations, case studies, and outbound content (LinkedIn posts, presentations, articles) around [Termboard](https://termboard.com).
 
-## Overview
+## Scope & Repository Boundaries
 
-Termboard, originally designed for semantic modeling and knowledge graphs, has powerful capabilities that make it suitable for investigative analysis:
+- **This repo (`termboard_analyze`)**: Domain knowledge, modeling methodology, vision/strategy explorations, case studies, LinkedIn drafts, presentations, and long-form articles.
+- **`termboard_app`**: Application source code, technical architecture docs, canonical domain metamodel (`docs/architecture/domain-metamodel.md`), and product positioning/roadmap (`docs/project/`).
+- **`termboard_manual`**: Polished end-user documentation tied to the current UI.
 
-- **Network Visualization**: Map relationships between people, organizations, and events
-- **Structured Metadata**: Use XFields to categorize entities by type, status, and other attributes
-- **Visual Semantics**: Color-code nodes by category and status for instant pattern recognition
-- **AI-Assisted Analysis**: Extract entities and relationships from unstructured documents
+**Promotion rule**: Explore freely here. Once a vision decision, positioning rule, or metamodel concept is finalized, promote a concise canonical summary to `termboard_app/docs/project/` or `termboard_app/docs/architecture/domain-metamodel.md`.
 
-## Contents
+## Directory Structure
 
-### Case Studies
+| Folder | Purpose |
+| --- | --- |
+| [semantics/](semantics/README.md) | Semantic modeling theory, methodologies, patterns, and references |
+| [vision/](vision/README.md) | Product strategy, positioning explorations, and future concept memos |
+| [case-studies/](case-studies/README.md) | Real-world domain models, analyses, and sample JSON exports |
+| [linkedin/](linkedin/README.md) | LinkedIn post drafts, hooks, content ideas, and published log |
+| [presentations/](presentations/README.md) | Slide decks, outlines, speaker notes, and demo scripts |
+| [articles/](articles/README.md) | Long-form essays, blog posts, and whitepapers |
 
-#### Madlanga Commission
+## Key Starting Points
 
-A real-world example analyzing the South African Madlanga Commission investigation network:
-
-- Network grew from 52 individuals/75 relationships to 67 individuals/140 relationships
-- Entities categorized by role: Cartel members, Politicians, SAPS officials, Victims, Witnesses
-- Demonstrates complex relationship mapping and evidence linking
-
-### Documentation
-
-- **[Investigative Workflow Guide](New%20documentation/INVESTIGATIVE_WORKFLOW_GUIDE.md)** - Step-by-step methodology for conducting complex investigations with Termboard, covering:
-  - Ontology setup and XField definitions
-  - Data ingestion strategies (Excel bulk import, AI-assisted extraction)
-  - Relationship structuring and temporal anchoring
-  - Layout best practices for different entity types
-
-### Feature Roadmap
-
-- **[Product Roadmap for Investigations](New%20Features/PRODUCT_ROADMAP_INVESTIGATIONS.md)** - Proposed features to enhance Termboard for investigative use, including:
-  - Relation XFields for structured relationship types
-  - Swimlane and timeline layouts
-  - Evidence management and attachment support
-  - Geospatial integration
-  - Advanced pathfinding tools
-
-## Quick Start for Investigators
-
-1. **Define your ontology** - Create Category and Status XFields before adding data
-2. **Map visual semantics** - Assign colors to categories and border colors to statuses
-3. **Use strong verbs** - Name relationships with action verbs (e.g., "Instructed", "Paid", not "Related to")
-4. **Anchor temporally** - Create Event nodes to track when people intersected
-5. **Link evidence** - Create evidence nodes as intermediaries between entity connections
-
-## Example Entity Categories
-
-| Category           | Description                             | Example Color |
-| ------------------ | --------------------------------------- | ------------- |
-| Person of Interest | Politicians, executives, key figures    | 🔴 Red        |
-| Organization       | Companies, departments, shell entities  | 🟢 Green      |
-| Event              | Meetings, incidents, transactions       | 🔵 Blue       |
-| Evidence           | Documents, records, testimony           | ⚫ Gray       |
-| Location           | Physical locations relevant to the case | 🟠 Orange     |
-
-## Example Status Markers
-
-| Status    | Description               | Border Color |
-| --------- | ------------------------- | ------------ |
-| Active    | Currently operating/alive | Default      |
-| Suspended | Under investigation       | 🟠 Orange    |
-| Deceased  | No longer alive           | ⚫ Black     |
-| Detained  | In custody or charged     | 🔴 Red       |
-| Witness   | Protected witness         | 🔵 Blue      |
-
-## License
-
-This documentation and methodology is provided for research and educational purposes. The case study data is based on publicly available information.
+- [Positioning Reference](vision/positioning-reference.md) — Working summary of Termboard positioning, tone, and privacy guardrails.
+- [Semantic Modeling Fundamentals](semantics/patterns/modeling-fundamentals.md) — Core modeling principles, relationship types, plain-English rules, and anti-patterns.
+- [LinkedIn Content Ideas](linkedin/ideas.md) — Post angles and hooks backlog.
+- [Reusable Pitch & Demo Outline](presentations/pitch-and-demo-outline.md) — Modular 5-min pitch and 20-min talk skeleton.
+- [Investigative Workflow Guide](semantics/methodology/investigative-workflow-guide.md) — Step-by-step methodology for network and investigative modeling in Termboard.
+- [Product Roadmap for Investigations](vision/investigations-roadmap.md) — Exploratory feature ideas for investigative analysis workflows.
+- [Madlanga Commission Case Study](case-studies/madlanga-commission/case_context.md) — Real-world network modeling example with Termboard JSON exports and quality reports.
