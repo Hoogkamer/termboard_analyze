@@ -5,8 +5,8 @@ Central repository for semantic modeling knowledge, vision explorations, case st
 ## Scope & Repository Boundaries
 
 - **This repo (`termboard_analyze`)**: Domain knowledge, modeling methodology, vision/strategy explorations, case studies, LinkedIn drafts, presentations, and long-form articles.
-- **`termboard_app`**: Application source code, technical architecture docs, canonical domain metamodel (`docs/architecture/domain-metamodel.md`), and product positioning/roadmap (`docs/project/`).
-- **`termboard_manual`**: Polished end-user documentation tied to the current UI.
+- **[`termboard_app`](https://github.com/Hoogkamer/termboard_app)**: Application source code, technical architecture docs, canonical domain metamodel (`docs/architecture/domain-metamodel.md`), and product positioning/roadmap (`docs/project/`).
+- **[`termboard_manual`](https://github.com/Hoogkamer/termboard_manual)** ([live manual](https://termboard.com/manual/)): Polished end-user documentation tied to the current UI.
 
 **Promotion rule**: Explore freely here. Once a vision decision, positioning rule, or metamodel concept is finalized, promote a concise canonical summary to `termboard_app/docs/project/` or `termboard_app/docs/architecture/domain-metamodel.md`.
 

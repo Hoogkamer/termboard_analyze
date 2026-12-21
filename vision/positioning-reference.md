@@ -10,7 +10,7 @@ Quick reference for outbound writing (LinkedIn, presentations, articles) and vis
    - Visually align domain experts, developers, and AI agents on one shared source of truth.
    - Capture concepts, relationships, and plain-English business rules, verify quality automatically, and export structured context (`AGENTS.md`, Markdown + YAML-LD vault, interactive HTML Living Spec, TypeScript contracts, JSON Schema, Mermaid diagrams).
 2. **Enterprise & Standards Moat (Data Architects, Stewards, Ontologists & Regulated Sectors)**
-   - Formal rigor behind an approachable visual studio: 31 automated quality checks (18 semantic + 13 business analysis checks), 0-100 Quality Scorecard, Competency Questions, External Catalog / LDM Mapping with Schema Drift detection, and open-standards round-tripping (OWL, Turtle, SKOS, Dutch NL-SBB, JSON-LD).
+   - Formal rigor behind an approachable visual studio: 32 automated quality checks (19 semantic + 13 business analysis checks), 0-100 Quality Scorecard, Competency Questions, External Catalog / LDM Mapping with Schema Drift detection, and open-standards round-tripping (OWL, Turtle, SKOS, Dutch NL-SBB, JSON-LD).
 
 ## Tone & Word-Choice Guardrails
 

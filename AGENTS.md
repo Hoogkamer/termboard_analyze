@@ -15,6 +15,9 @@ This repository holds domain knowledge about semantic modeling, vision/strategy 
 
 ## Boundaries & Anti-Drift
 
+- **Related Repositories**:
+  - `../termboard_app` (`https://github.com/Hoogkamer/termboard_app`) — canonical product docs (`docs/project/positioning-and-guardrails.md`, `docs/project/messaging.md`, `docs/architecture/domain-metamodel.md`).
+  - `../termboard_manual` (`https://github.com/Hoogkamer/termboard_manual`, published at `https://termboard.com/manual/`) — end-user documentation (`docs/`).
 - **Canonical Product Truth**: When referencing current Termboard capabilities, positioning, or domain concepts, verify against `../termboard_app/docs/project/positioning-and-guardrails.md`, `../termboard_app/docs/project/messaging.md`, and `../termboard_app/docs/architecture/domain-metamodel.md` (when available in workspace).
 - **Promotion Rule**: Ideas start and evolve here. When a vision exploration or modeling convention becomes an official product decision, summarize and promote it to `termboard_app` (and `termboard_manual` if user-facing).
 - **Git**: Do not commit automatically unless explicitly requested by the user.
