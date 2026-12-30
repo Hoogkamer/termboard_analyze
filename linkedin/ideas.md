@@ -4,6 +4,7 @@ Backlog of post angles grounded in real semantic modeling challenges and Termboa
 
 ## Theme 1: AI Coding Agents & Domain Truth
 
+- **Removing layers / Hourglass architecture**: Reacting to the "AI removes abstraction layers" trend — middle plumbing collapses while bug museums and open standards stay, making the top semantic/domain-model layer load-bearing. Drafted in `2026-12-30-removing-layers-semantic-truth.md`.
 - **Why coding agents hallucinate business rules**: Agents read code syntax well, but domain intent lives in people's heads or stale wikis. Flat Markdown specs drift; structured visual models + automated checks give agents verified ground truth.
 - **Context engineering starts with domain modeling**: Before prompting an AI to build a feature, align humans on concepts, relationships, and plain-English rules — then export clean `AGENTS.md` / TypeScript / Living Spec context.
 
